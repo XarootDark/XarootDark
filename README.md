@@ -1,5 +1,8 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/XarootDark/XarootDark/refs/heads/main/cover.png" alt="Xaroot Dark Banner" width="100%" style="max-width:100%;display:block;margin:0 auto;" />
+
+
 ```
 ██╗  ██╗ █████╗ ██████╗  ██████╗  ██████╗ ████████╗    ██████╗  █████╗ ██████╗ ██╗  ██╗
 ╚██╗██╔╝██╔══██╗██╔══██╗██╔═══██╗██╔═══██╗╚══██╔══╝    ██╔══██╗██╔══██╗██╔══██╗██║ ██╔╝
